@@ -1,0 +1,194 @@
+Crie um layout de landing page no Figma para um serviço de marketing digital e gestão de redes sociais.
+
+Idioma: Português (Brasil)
+
+Nome da empresa: Marketing Digital
+
+Objetivo da página:
+Gerar leads para serviços de gestão de redes sociais e marketing digital.
+
+Estilo visual:
+Design moderno, minimalista e profissional.
+Inspirado em Stripe, Notion e Webflow.
+
+Características visuais:
+
+* Layout limpo
+* Muito espaço em branco
+* Tipografia moderna
+* Cards com cantos arredondados
+* Botões grandes e modernos
+* Ilustrações minimalistas
+* Interface amigável e profissional
+
+Paleta de cores:
+
+Primária: #6C4CF1 (roxo)
+Secundária: #F6C945 (amarelo)
+Apoio: #B9A8FF (roxo claro)
+Cinza claro: #F7F7F7
+Texto: #1A1A1A
+
+Fundo principal: branco ou cinza muito claro.
+
+Tipografia:
+Inter ou Poppins.
+
+Grid:
+12 colunas
+layout responsivo desktop (1440px).
+
+Utilizar Auto Layout em todas as seções.
+
+Estrutura da landing page:
+
+1 — Hero Section
+
+Título:
+Transforme suas redes sociais em uma máquina de atrair clientes
+
+Subtítulo:
+Ajudamos empresas a crescer no Instagram e nas redes sociais com estratégia, conteúdo profissional e gestão completa.
+
+Botões:
+Botão primário roxo:
+Solicitar proposta
+
+Botão secundário outline:
+Falar no WhatsApp
+
+Imagem:
+Smartphone mostrando redes sociais ou posts de Instagram.
+
+Layout:
+Texto à esquerda
+Imagem à direita.
+
+---
+
+2 — Seção Problemas
+
+Título:
+Sua empresa passa por isso?
+
+Criar 4 cards com ícones:
+
+* Falta de tempo para cuidar das redes sociais
+* Pouco engajamento nas publicações
+* Dificuldade em criar conteúdo profissional
+* Poucos clientes vindos das redes sociais
+
+Layout em grid de 4 cards.
+
+---
+
+3 — Seção Serviços
+
+Título:
+O que fazemos pela sua empresa
+
+Cards com ícones:
+
+* Planejamento estratégico de conteúdo mensal
+* Criação de artes para feed e stories
+* Organização do calendário de publicações
+* Gestão e acompanhamento das redes sociais
+* Adequação visual conforme identidade da marca
+
+Layout em grid moderno.
+
+---
+
+4 — Seção Planos
+
+Criar 4 cards de planos.
+
+Essencial
+R$ 300 / mês
+
+Intermediário
+R$ 400 / mês
+
+Profissional
+R$ 500 / mês
+
+Premium
+R$ 600 / mês
+
+Destacar o plano Profissional com:
+
+* borda roxa
+* fundo levemente destacado
+* selo “Mais popular”.
+
+---
+
+5 — Depoimentos
+
+Criar 3 cards com:
+
+Foto de cliente
+Nome
+Avaliação ⭐⭐⭐⭐⭐
+Pequeno depoimento positivo.
+
+---
+
+6 — Como Funciona
+
+Mostrar processo em 4 etapas com ícones.
+
+1 Reunião de alinhamento
+2 Planejamento estratégico mensal
+3 Criação das artes
+4 Publicação e acompanhamento
+
+Layout horizontal tipo timeline.
+
+---
+
+7 — CTA Final
+
+Título:
+Pronto para transformar suas redes sociais?
+
+Subtítulo:
+Receba um plano estratégico para sua empresa crescer nas redes sociais.
+
+Botões:
+
+Solicitar proposta
+Falar no WhatsApp
+
+Fundo com cor roxa clara ou gradiente.
+
+---
+
+8 — Rodapé
+
+Empresa:
+Marketing Digital
+
+Contato:
+
+WhatsApp
++55 94 99138-1675
+
+Email
+[contato@jnmaker.com.br](mailto:contato@jnmaker.com.br)
+
+Links de redes sociais:
+
+Instagram
+Facebook
+LinkedIn
+
+---
+
+Extras de design:
+
+* Criar componentes reutilizáveis para botões e cards
+* Aplicar Auto Layout
+* Usar espaçamento consistente
+* Utilizar ícones modernos
+* Preparar layout responsivo
